@@ -1,0 +1,14 @@
+{
+  "name": "musewright",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Local-first AI-assisted story and novel writing platform.",
+  "scripts": {
+    "dev": "NODE_NO_WARNINGS=1 node apps/api/src/server.mjs",
+    "smoke": "NODE_NO_WARNINGS=1 node scripts/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=25.0.0"
+  }
+}
